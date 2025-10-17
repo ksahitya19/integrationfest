@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integration Fest | Home</title>
+
+  <!-- Particle.js Library -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: white;
+      overflow: hidden;
+    }
+
+    /* Particle Background */
+    #particles-js {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      position: sticky;
+      top: 0;
+    }
+
+    nav h1 {
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      color: #ffcc00;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav ul li {
+      position: relative;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li:hover {
+      color: #ffcc00;
+    }
+
+    /* Hover underline animation */
+    nav ul li::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background-color: #ffcc00;
+      transition: width 0.3s ease;
+    }
+
+    nav ul li:hover::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      margin-top: 15vh;
+      padding: 40px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #ffcc00;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #ddd;
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      margin-top: 40px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      color: black;
+      background: #ffcc00;
+      padding: 12px 30px;
+      border-radius: 25px;
+      margin: 10px;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+
+    .buttons a:hover {
+      background: #fff;
+      transform: scale(1.1);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <!-- Particle Background -->
+  <div id="particles-js"></div>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Integration Fest</h1>
+    <ul>
+      <li>Home</li>
+      <li>Events</li>
+      <li>Registration</li>
+      <li>Sponsors</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to Integration 2025</h2>
+    <p>
+      The annual fest celebrating the fusion of technology, culture, and sports — hosted by ISI Kolkata. 
+      Dive into events like SPARQ, MTRP, Alaap, MUN, and much more!
+    </p>
+
+    <div class="buttons">
+      <a href="#">Explore Events</a>
+      <a href="#">Register Now</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Integration Fest | ISI Kolkata
+  </footer>
+
+  <!-- Particle Configuration -->
+  <script>
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 120 },
+        "color": { "value": "#ffcc00" },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 0.6 },
+        "size": { "value": 3 },
+        "move": { "enable": true, "speed": 2 }
+      },
+      "interactivity": {
+        "events": {
+          "onhover": { "enable": true, "mode": "repulse" }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
