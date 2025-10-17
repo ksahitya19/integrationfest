@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Integration Fest | Events</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+  body {
+    background: radial-gradient(circle at top, #000015 0%, #000010 100%);
+    color: #fff;
+    min-height: 100vh;
+  }
+
+  header {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    text-align: center;
+    color: #ffcc00;
+    font-size: 2rem;
+    letter-spacing: 2px;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    background: rgba(255, 204, 0, 0.1);
+    padding: 15px;
+    gap: 40px;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    position: relative;
+  }
+
+  nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background: #ffcc00;
+    transition: width 0.3s;
+  }
+  nav a:hover::after { width: 100%; }
+
+  main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  h2 {
+    color: #ffcc00;
+    margin-top: 40px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #ffcc00;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  details {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  details:hover {
+    background: rgba(255, 204, 0, 0.15);
+  }
+
+  summary {
+    font-size: 1.2rem;
+    color: #fff;
+    font-weight: 600;
+    list-style: none;
+  }
+
+  ul {
+    list-style: circle;
+    margin-left: 20px;
+    margin-top: 10px;
+  }
+
+  ul li {
+    margin: 6px 0;
+    color: #ddd;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 15px;
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+</style>
+</head>
+<body>
+  <header>Integration Fest 2025 | Events</header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Tech</a>
+    <a href="#">Cultural</a>
+    <a href="#">Sports</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Twelve Events</h2>
+      <details>
+        <summary>Tech</summary>
+        <ul>
+          <li>SPARQ (sparq.integrationfest.in, subdomain)</li>
+          <li>
+            <details>
+              <summary>MTRP (mtrp.integrationfest.in, subdomain)</summary>
+              <ul>
+                <li>Brochure (detailed regulations)</li>
+                <li>Important Dates</li>
+                <li>Results (Later)</li>
+                <li>Past Speakers</li>
+                <li>Alumni</li>
+                <li>Resources</li>
+              </ul>
+            </details>
+          </li>
+          <li>IntegrationBee</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>Cultural</summary>
+        <ul>
+          <li>Alaap</li>
+          <li>MUN</li>
+          <li>Between The Lines</li>
+          <li>Thru-Da-Lens</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>Sports</summary>
+        <ul>
+          <li>Cricket</li>
+          <li>Football</li>
+          <li>Chess</li>
+          <li>Table Tennis</li>
+          <li>Bridge</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer>© 2025 Integration Fest | Indian Statistical Institute, Kolkata</footer>
+</body>
+</html>
